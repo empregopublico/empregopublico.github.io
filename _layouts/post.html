@@ -57,7 +57,9 @@
 		<p>Informação completa disponível no site oficial da oferta de emprego:</p>
 		<p><a target="_blank" href="https://www.bep.gov.pt/pages/oferta/Oferta_Detalhes.aspx?CodOferta={{ page.Id }}">www.bep.gov.pt/pages/oferta/Oferta_Detalhes.aspx?CodOferta={{ page.Id }}</a></p>
 		<p><br/></p>
-		
+		<h3>Mapa:</h3>
+		<p><a href="https://www.google.com/maps/place?q={{ page.Empregador | url_encode }}+{{ page.Concelho | url_encode}}&language=pt-PT" target="_blank">{{ page.Empregador }}, {{ page.CodigoPostal }}</a></p>
+		<p><br/></p>
 		<h3>Mais ofertas de emprego no distrito de {{page.Distrito}}?</h3>
 		{% if page.Distrito contains "Aveiro" %}
 		<p><a href="/emprego-aveiro.html">Lista de últimas ofertas de emprego no distrito de {{page.Distrito}}</a>.</p>
@@ -115,9 +117,7 @@
 		
 		{% endif %}	
 		
-        <p><br/></p>
-		<h3>Mapa:</h3>
-		<p><a href="https://www.google.com/maps/place?q={{ page.Empregador | url_encode }}+{{ page.Concelho | url_encode}}&language=pt-PT" target="_blank">{{ page.Empregador }}, {{ page.CodigoPostal }}</a></p>
+
 		<!--<iframe title="mapa {{ page.Empregador }}, {{ page.Concelho }}" width="350" height="350" style="border:0" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed/v1/place?q={{ page.Empregador | url_encode }}+{{ page.Concelho | url_encode}}&language=pt-PT&key=AIzaSyDhY_DeivuFCPgnnH3lqMITRrdSIPRxL1w"></iframe> -->
 
 		
