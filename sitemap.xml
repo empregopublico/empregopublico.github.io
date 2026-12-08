@@ -81,5 +81,20 @@ layout: null
     <url>
       <loc>https://empregopublico.github.io/emprego-viseu.html</loc>
       <changefreq>daily</changefreq>
-    </url> 		
+    </url> 	
+	
+  {%- for post in site.posts -%}
+  {%- capture nowunix -%}{{'now' | date: '%s'}}{%- endcapture -%}
+  {%- capture posttime -%}{{post.DataFecho | date: '%s'}}{%- endcapture -%}
+  {%- if posttime >= nowunix -%}
+    <url>
+      <loc>{{ site.url }}{{ post.url }}</loc>
+      {%- if post.lastmod == null -%}
+        <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
+      {%- else -%}
+        <lastmod>{{ post.lastmod | date_to_xmlschema }}</lastmod>
+      {%- endif -%}
+    </url>
+  {%- endif -%}
+  {%- endfor -%}
 </urlset>
