@@ -8,6 +8,9 @@ layout: null
       <changefreq>daily</changefreq>
     </url>
     <url>
+      <loc>https://empregopublico.github.io/llms.txt</loc>
+    </url>	
+    <url>
       <loc>https://empregopublico.github.io/emprego-aveiro.html</loc>
       <changefreq>daily</changefreq>
     </url> 
