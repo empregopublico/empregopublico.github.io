@@ -1,8 +1,6 @@
 # Emprego Público - Projeto de dados abertos
 
-> Repositório e portal de dados abertos que torna as ofertas de emprego público da Bolsa de Emprego Público (https://www.bep.gov.pt/) indexáveis por motores de busca e agentes de IA, através de dados estruturados (Schema.org) e ficheiros Markdown.
-
-- Cada oferta indexada inclui o cargo, datas de abertura e fecho do concurso público, entidade, localização/morada e instruções de candidatura.
+> Repositório e portal de dados abertos que torna as ofertas de emprego público da Bolsa de Emprego Público (https://www.bep.gov.pt/) indexáveis por motores de busca e agentes de IA, através de dados estruturados (Schema.org) e ficheiros Markdown. Cada oferta indexada inclui o cargo, datas de abertura e fecho do concurso público, entidade, localização/morada e instruções de candidatura.
 
 ## Dados Principais e Feeds
 
